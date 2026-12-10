@@ -1,1 +1,1 @@
-({MAKEFUN_INPUT_DIR:i,MAKEFUN_OUTPUT_DIR:o}=process.env),f=require('fs'),d=f.readdirSync(i)[0],f.writeFileSync(o+'/'+d.slice(0,-2)+'out',f.readFileSync(i+'/'+d,'utf8').replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+({MAKEFUN_INPUT_DIR:i,MAKEFUN_OUTPUT_DIR:o}=process.env),f=require('fs'),d=f.readdirSync(i)+'',f.writeFileSync(o+'/'+d.slice(0,-2)+'out',(f.readFileSync(i+'/'+d)+'').replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
