@@ -12,4 +12,4 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-tiny-rle-sho
 node main.ts
 ```
 
-Reads `/input/<id>.in`, writes `/output/<id>.out`.
+Reads `/input/<id>.in` → `/output/<id>.out`.
